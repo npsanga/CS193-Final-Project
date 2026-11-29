@@ -79,7 +79,7 @@ Thank you for using screen time session tracker :)
 - [ ] Error handling
 - [ ] Make it runnable from the terminal or a desktop file
 - [ ] Compute weekly average difference, save to CSV every week
-- [ ] Session removal (added!)
+- [ ] Session removal (completed)
 
 ## Author
 
