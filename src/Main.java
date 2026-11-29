@@ -14,12 +14,12 @@ public class Main {
         while (true) {
             while (true) {
                 try {
-                input = Integer.parseInt(IO.readln("New Session [1]\nView Sessions [2]\nRemove Session [3]\nExit [4]\n"));
-                if (input < 1 || input > 4) {
-                    IO.println("Invalid");
-                } else {
-                    break;
-                }
+                    input = Integer.parseInt(IO.readln("New Session [1]\nView Sessions [2]\nRemove Session [3]\nExit [4]\n"));
+                    if (input < 1 || input > 4) {
+                        IO.println("Invalid");
+                    } else {
+                        break;
+                    }
                 } catch (NumberFormatException | NullPointerException e) {
                     IO.println("Invalid");
                 }
