@@ -14,8 +14,8 @@ public class Main {
         while (true) {
             while (true) {
                 try {
-                input = Integer.parseInt(IO.readln("New Session [1]\nView Sessions [2]\nExit [3]\n"));
-                if (input < 1 || input > 3) {
+                input = Integer.parseInt(IO.readln("New Session [1]\nView Sessions [2]\nRemove Session [3]\nExit [4]\n"));
+                if (input < 1 || input > 4) {
                     IO.println("Invalid");
                 } else {
                     break;
@@ -39,6 +39,9 @@ public class Main {
                 }
             } else if (input == 2) {
                 dm.displayData();
+            } else if (input == 3) {
+                int sessionNumber = Integer.parseInt(IO.readln("Enter session number to remove:\n"));
+                dm.removeSession(sessionNumber);
             } else {
                 IO.println("Thank you for using screen time session tracker :)");
                 break;

@@ -78,4 +78,21 @@ public class DataManagement {
             i++;
         }
     }
+
+    public void removeSession(int sessionNumber) {
+        if (sessionNumber < 1 || sessionNumber > data.size()) {
+            IO.println("Invalid session number");
+            return;
+        }
+        data.remove(sessionNumber - 1);
+        try {
+            PrintWriter pw = new PrintWriter(new FileWriter(fileName));
+            for (String s : data) {
+                pw.println(s);
+            }
+            pw.close();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
 }
