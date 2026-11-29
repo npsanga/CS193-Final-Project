@@ -12,7 +12,7 @@ A problem I have is that sometimes I tell myself I can have a little break from 
 - Creating a session takes the user's desired session length, date, and how long they actually ended up spending on the screen
 - Removing a session is based on the session number which the user can view if they view the sessions
 
-![System diagram](docs/SystemDiagramPNG.png)
+![System diagram](docs/DesignDiagram.png)
 
 ## Tech Stack
 
