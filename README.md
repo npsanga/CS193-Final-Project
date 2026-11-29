@@ -21,16 +21,58 @@ A problem I have is that sometimes I tell myself I can have a little break from 
 
 ## Setup
 
-Step-by-step: how does someone who just cloned your repo get it
-running?
+Requires Java 25+
 
-[Unfinished]
-
+```bash
+git clone https://github.com/npsanga/CS193-Final-Project.git
+cd CS193-Final-Project
+```
+  
 ## Usage
 
-How to actually run the thing, with examples.
-
-[Unfinished]
+```bash
+java Main
+```
+Example run:
+```bash
+New Session [1]
+View Sessions [2]
+Remove Session [3]
+Exit [4]
+1
+Enter session time in minutes:
+20
+Enter session date (String with no comma, any format):
+November 20 2026
+Enter actual session length in minutes:
+24
+New Session [1]
+View Sessions [2]
+Remove Session [3]
+Exit [4]
+2
+=============================================
+Session: 1
+Desired Session Length: 20.0 minutes
+Session Date: November 20 2026
+Actual Session Length: 24.0 minutes
+4.0 minutes over expected length :(
+=============================================
+New Session [1]
+View Sessions [2]
+Remove Session [3]
+Exit [4]
+3
+Enter session number to remove:
+1
+Removed session 1
+New Session [1]
+View Sessions [2]
+Remove Session [3]
+Exit [4]
+4
+Thank you for using screen time session tracker :)
+```
 
 ## Roadmap
 
