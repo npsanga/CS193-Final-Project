@@ -82,6 +82,9 @@ Thank you for using screen time session tracker :)
 - [ ] Compute weekly average difference, save to CSV every week
 - [ ] Session removal (completed)
 
+## Demo
+https://www.youtube.com/watch?v=9Md34Ntv9rk
+
 ## Author
 
 Nathan Sanga, https://github.com/npsanga/CS193-Final-Project/edit/main/README.md
