@@ -31,6 +31,7 @@ cd CS193-Final-Project
 ## Usage
 
 ```bash
+javac Main.java
 java Main
 ```
 Example run:
