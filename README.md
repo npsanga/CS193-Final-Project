@@ -80,7 +80,7 @@ Thank you for using screen time session tracker :)
 
 - [ ] Make it runnable from a desktop file
 - [ ] Compute weekly average difference, save to CSV every week
-- [ ] Session removal
+- [ ] Session removal (completed)
 
 ## Author
 
